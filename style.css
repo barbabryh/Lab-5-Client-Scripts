@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+}
+h1 { text-align: center; }
+.controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.controls input, .controls select {
+  padding: 8px;
+  font-size: 16px;
+}
+.catalog {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 15px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+}
+.card h3 { margin: 0 0 8px; }
+.card .category { color: #777; margin: 0 0 8px; }
+.card .price { font-weight: bold; margin: 0; }
+.empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #777;
+}
